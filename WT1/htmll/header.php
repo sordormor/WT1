@@ -22,7 +22,7 @@
             <li class="liSt"><a href="Portfolio.php">Portfolio</a></li>
             <li class="liSt"><a href="">Kontakti</a></li>
             <li class="liSt"><a href="Rofl.php">Rafls</a></li>
-             <li><a href="Reg.php">Regestration</a></li>
+             <li><a href="Reg.php">Regestrati</a></li>
         </ul>
     </nav>
 </header>

@@ -10,7 +10,7 @@
 </head>
 <body>
     <?php
-     required('header.php');
+     require('header.php');
     ?>
     <div>
         <img src="images/meme.png" alt="Trololo">

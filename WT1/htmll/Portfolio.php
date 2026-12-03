@@ -10,7 +10,7 @@
 </head>
 <body>
     <?php
-     required("header.php";)
+     require("header.php");
     ?>
     
 <form action="" method="get" enctype="multipart/form-data">
