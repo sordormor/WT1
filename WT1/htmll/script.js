@@ -8,5 +8,4 @@ function loadImg(img,id){}
 function datacheck(){
     showPrompt("Введите что-нибудь<br>...умное :)", function(value) {
   alert(value);});
-
 }
