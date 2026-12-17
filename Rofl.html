@@ -29,28 +29,34 @@
       <h1>
         Voprosi?
     </h1>
-
-<form class="contain, formsST" style="margin: auto; width: auto;">
-<div class="flex-input-text"><div>Как ответ? Нада?</div>
+<div class="contain">
+<form class="formsSt" style="margin: auto; width: auto;">
+<div class="flex-input-text">Как ответ? Нада?<br></div>
 <label for ="r_mail">
-    <input type="radio" name="ans" id = "r_mail"> <div>Почка</div>
-     <input type="radio" name="ans" id = "r_mail"> <div>Не, спасибо</div>
-</label><br>
-</div>
+    <div><input type="radio" name="ans" id = "r_mail"> Почка</div>
+    <div> <input type="radio" name="ans" id = "r_tel"> По телефону</div>
+    <div> <input type="radio" name="ans" id = "r_no"> Не, спасибо</div>
+</label>
+<label for="ques_theme">Выберите тему вопроса:</label>
+<select id="ques_theme" name="ques_theme">
+  <option value="prank">По приколу</option>
+  <option value="important">Что-то важное</option>
+  <option value="question">Вопрос</option>
+</select>
 <div><label for="name_input">Ваше имечко
 <input type="text"name = "name_input"id = "name_input" size="30" pattern="[A-z]+" required>
 </label></div>
-<div><label for="phone_input">Тилифонеро</label>
+<label for="phone_input">Тилифонеро
 <input type="tel"name = "phone_input"id = "phone_input" size="30">
-</div>
+</label>
 <div><label for="mail_input">Почка</label></div>
-<input type="email"name = "mail_input"id = "mail_input" size="30" class="cyanBack, contain">
-<div><label for="question_input" class="cyanBack">Вапрос</label>
-<textarea cols="50" rows="10" class="cyanBack"></textarea>
+<input type="email"name = "mail_input"id = "mail_input" size="30" class="">
+<div><label for="question_input" class="">Вапрос<br></label>
+<textarea name = "question_input" id="question_input" cols="50" rows="10" class=""></textarea>
 </div>
 <div><input type="button" id = "chk" value="Отправить"></div>
 </form>
-
+</div>
 <dialog id="confirmation" aria-labelledby="confirm-title" class="dialSt">
     <h2 id="confirm-title">Удалить все товары?</h2>
     <p>Это действие нельзя отменить.</p>
